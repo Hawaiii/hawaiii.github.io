@@ -5,18 +5,25 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#bbdffc">
   <title>It’s raining koalas. · Yi Hua</title>
-  <meta name="description" content="One sleepy koala, reconstructed in 3D from an Australian holiday photo. Pick one up and let it fly.">
+  <meta name="description" content="Tap, toss and launch sleepy 3D koalas. How many can you rain down without waking one?">
   <link rel="icon" href="./icon.png">
   <meta property="og:image" content="https://hawaiii.github.io/koalas/preview.jpg">
-  <script type="module" crossorigin src="./assets/index-CLyczZwk.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CXikMILH.css">
+  <script type="module" crossorigin src="./assets/index-BqjogBuD.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B6HPcRTL.css">
 </head>
 <body>
-  <canvas id="stage" aria-label="Tap the pile to make it bounce. Drag a koala to swing or throw it. Press Space to toss one." tabindex="0"></canvas>
-  <header><h1>it’s raining koalas.</h1><output id="count">0 dropped · 0 awake</output></header>
-  <button id="more" disabled>more koalas <span>↓</span></button>
+  <canvas id="stage" aria-label="Tap to bounce, drag to toss, or hold the pile and release to launch. Press Space to toss one." tabindex="0"></canvas>
+  <header><h1>it’s raining koalas.</h1><output id="count">0 dropped · 0 awake</output><p id="hint">tap to bounce · drag to toss · hold to launch</p></header>
+  <div id="weather-controls">
+    <button id="more" disabled>more koalas <span>↓</span></button>
+    <button id="moon" disabled aria-pressed="false">moon gravity ☾</button>
+  </div>
+  <div id="announcement" role="status" hidden></div>
+  <div id="charge" aria-hidden="true" hidden></div>
+  <div id="warning" aria-hidden="true" hidden></div>
   <div id="loading" role="status">waking up the physics…</div>
   <button id="credit">Made with FLiTo ↗</button>
+  <button id="share" disabled>share ↗</button>
   <button id="sound" aria-label="Enable sound" title="Enable sound" aria-pressed="false">
     <svg width="19" height="19" viewBox="0 0 24 24" aria-hidden="true" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
     <path d="M3 9h4l5-4v14l-5-4H3z" fill="currentColor"/><path id="waves" d="m16 10 5 5m0-5-5 5"/></svg>
